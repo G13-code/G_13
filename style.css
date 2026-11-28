@@ -1,0 +1,157 @@
+body {
+    background-image: url("./thehotel.png");
+    background-color: #000;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+@media (max-width: 768px) {
+    body {
+        background-size: cover;
+        background-position: center top;
+    }
+}
+h1 {
+    text-align: center;
+}
+.Youtube {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.TikTok {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.Discord {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+    cursor: default;
+}
+
+.Chess {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+    cursor: default;
+}
+
+.Steam {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+    cursor: default;
+}
+a, a:hover, a:active, a:visited { color: white; }
+
+a {text-decoration: none; }
+
+button {
+  background-color: #ffdebd;
+  font-family: Oswald, sans-serif;
+  border: none;
+  color: #5b3b34;
+  padding: 5px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 30px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.DiscordServer {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+.switch {
+  position: relative;
+  display: block;
+  width: 60px;
+  height: 34px;
+  margin: 0 auto;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  align-items: center;
+  text-align: center;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #2d1e18;
+  -webkit-transition: .1s;
+  transition: .1s;
+  align-items: center;
+  text-align: center;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #79564a;
+  -webkit-transition: .4s;
+  transition: .4s;
+  align-items: center;
+  text-align: center;
+}
+
+
+input:checked + .slider {
+  background-color: #8e6754;
+  align-items: center;
+  text-align: center;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #8e6754;
+  align-items: center;
+  text-align: center;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+  background-color: #ffdebd;
+  align-items: center;
+  text-align: center;
+}
+.slider.round {
+  border-radius: 34px;
+  align-items: center;
+  text-align: center;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+  align-items: center;
+  text-align: center;
+}
+
+audio {
+  align-items: center;
+  text-align: center;
+}
