@@ -1,3 +1,5 @@
+
+
 body {
     background-image: url("./thehotel.png");
     background-color: #000;
@@ -154,4 +156,50 @@ input:checked + .slider:before {
 audio {
   align-items: center;
   text-align: center;
+}
+
+
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+    background-position: center top;
+    background-size: cover;
+  }
+
+  h1 {
+    margin: 12px 8px;
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  button {
+    max-width: calc(100% - 32px);
+    box-sizing: border-box;
+    margin: 6px auto;
+    padding: 10px 20px;
+    font-size: clamp(18px, 5vw, 24px);
+  }
+
+  .Youtube,
+  .TikTok,
+  .Discord,
+  .Chess,
+  .Steam,
+  .DiscordServer {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px 12px;
+  }
+
+  .switch {
+    width: 60px;
+    height: 34px;
+  }
+
+  audio {
+    display: block;
+    width: min(90%, 400px);
+    max-width: 100%;
+    margin: 12px auto;
+  }
 }
