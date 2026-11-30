@@ -171,6 +171,9 @@ audio {
   text-align: center;
 }
 
+.Info {
+  text-align: center;
+}
 
 
 @media (max-width: 768px) {
@@ -220,4 +223,8 @@ audio {
     max-width: 100%;
     margin: 12px auto;
   }
+}
+
+button:hover {
+  background-color: #b3a092;
 }
