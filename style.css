@@ -5,9 +5,10 @@ body {
     background-image: url("./thehotel.webp");
     background-color: #000;
     background-repeat: no-repeat;
-    font-family: Oswald, sans-serif;
+    font-family: Oswald Light, sans-serif;
     color: white;
     min-height: 100vh;
+    text-align: center;
 }
 @media (max-width: 768px) {
     body {
@@ -82,6 +83,12 @@ button {
   border-radius: 10px;
 }
 
+.DiscordServer {
+    font-family: Oswald, sans-serif;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
 
 .switch {
   position: relative;
@@ -220,4 +227,8 @@ audio {
 
 button:hover {
   background-color: #b3a092;
+}
+
+.name {
+  font-size: 40px;
 }
