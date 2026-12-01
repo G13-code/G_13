@@ -5,7 +5,7 @@ body {
     background-image: url("./thehotel.webp");
     background-color: #000;
     background-repeat: no-repeat;
-    font-family: Oswald Light, sans-serif;
+    font-family: Oswald, sans-serif;
     color: white;
     min-height: 100vh;
     text-align: center;
