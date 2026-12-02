@@ -10,14 +10,18 @@ body {
     min-height: 100vh;
     text-align: center;
 }
-@media (max-width: 768px) {
-    body {
-        background-size: cover;
-    background-position: center center;
-    min-height: 100svh;
+
+.Mines {
+    background-size: cover;
+    background-image: url("./themines.webp");
+    background-color: #000;
+    background-repeat: no-repeat;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
     text-align: center;
-    }
 }
+
 h1 {
     text-align: center;
 }
@@ -178,11 +182,24 @@ audio {
 
 
 @media (max-width: 768px) {
+    #theme-switch {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: auto;
+  }
   body {
     background-attachment: scroll;
     background-position: center center;
     background-size: cover;
     font-size: 18px;
+    min-height: 100svh;
+    text-align: center;
   }
 
   h1 {
@@ -231,4 +248,26 @@ button:hover {
 
 .name {
   font-size: 40px;
+}
+
+#theme-switch{
+  height: 50px;
+  width: 50px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#theme-switch svg:last-child{
+  display: none;
+}
+
+.Mines #theme-switch svg:first-child{
+  display: none;
+}
+
+.Mines #theme-switch svg:last-child{
+  display: block;
 }
