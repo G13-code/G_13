@@ -1,4 +1,8 @@
 
+@font-face {
+  font-family: DoorsFont;
+  src: url(ZhongWeiYuanFangCJK-Regular.woff2);
+}
 
 body {
   background-size: cover;
@@ -248,6 +252,7 @@ button:hover {
 
 .name {
   font-size: 40px;
+  font-family: DoorsFont;
 }
 
 #theme-switch{
