@@ -26,6 +26,17 @@ body {
     text-align: center;
 }
 
+.Outdoors {
+    background-size: cover;
+    background-image: url("./theoutdoors.webp");
+    background-color: #000;
+    background-repeat: no-repeat;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
 h1 {
     text-align: center;
 }
@@ -184,19 +195,11 @@ audio {
   text-align: center;
 }
 
+.help {
+  text-align: left;
+}
 
 @media (max-width: 768px) {
-    #theme-switch {
-    position: absolute;
-    height: 50px;
-    width: 50px;
-    padding: 0;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    right: auto;
-  }
   body {
     background-attachment: scroll;
     background-position: center center;
@@ -253,26 +256,31 @@ button:hover {
 .name {
   font-size: 40px;
   font-family: DoorsFont;
+
+  .label1{
+  height: 20px;
+  width: 40px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 }
 
 #theme-switch{
-  height: 50px;
-  width: 50px;
+  height: 20px;
+  width: 100px;
   padding: 0;
-  border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-#theme-switch svg:last-child{
-  display: none;
-}
-
-.Mines #theme-switch svg:first-child{
-  display: none;
-}
-
-.Mines #theme-switch svg:last-child{
-  display: block;
+.label1{
+  height: 20px;
+  width: 40px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
