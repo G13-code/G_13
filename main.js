@@ -1,5 +1,5 @@
 const themeSwitch = document.getElementById('theme-switch')
-const themes = ['Mines', 'Outdoors']
+const themes = ['Mines', 'Outdoors', 'Backdoor', 'Archives', 'Stairwell']
 
 const applyTheme = (theme) => {
   document.body.classList.remove(...themes)
