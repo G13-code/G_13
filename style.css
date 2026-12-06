@@ -37,6 +37,38 @@ body {
     text-align: center;
 }
 
+.Backdoor {
+    background-size: cover;
+    background-image: url("./thebackdoor.webp");
+    background-color: #000;
+    background-repeat: no-repeat;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+.Archives {
+    background-size: cover;
+    background-image: url("./thearchives.webp");
+    background-color: #000;
+    background-repeat: no-repeat;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.Stairwell {
+    background-size: cover;
+    background-image: url("./thestairwell.webp");
+    background-color: #000;
+    background-repeat: no-repeat;
+    font-family: Oswald, sans-serif;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
 h1 {
     text-align: center;
 }
@@ -284,4 +316,5 @@ button:hover {
   justify-content: center;
   align-items: center;
 }
+
 
