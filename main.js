@@ -1,17 +1,16 @@
 const themeSwitch = document.getElementById('theme-switch')
+const themes = ['Mines', 'Outdoors']
 
-const enableTheme = () => {
-    document.body.classList.add('Mines')
-    localStorage.setItem('Mines', 'active')
+const applyTheme = (theme) => {
+  document.body.classList.remove(...themes)
+  if (themes.includes(theme)) {
+    document.body.classList.add(theme)
+  }
+  localStorage.setItem('theme', theme)
 }
 
-const disableTheme = () => {
-    document.body.classList.remove('Mines')
-    localStorage.removeItem('Mines')
-}
+const saved = localStorage.getItem('theme') || themeSwitch.value
+themeSwitch.value = saved
+applyTheme(saved)
 
-if (localStorage.getItem('Mines') === 'active') enableTheme()
-
-themeSwitch.addEventListener('click', () => {
-    localStorage.getItem('Mines') !== 'active' ? enableTheme() : disableTheme()
-})
+themeSwitch.addEventListener('change', () => applyTheme(themeSwitch.value))
